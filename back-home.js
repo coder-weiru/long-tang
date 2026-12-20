@@ -15,7 +15,7 @@
   var style = document.createElement('style');
   style.textContent =
     '.lt-back{position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;' +
-    'min-height:44px;padding:10px 18px;background:#B23A2B;color:#F7EFDD;text-decoration:none;' +
+    'box-sizing:border-box;min-height:44px;padding:10px 18px;white-space:nowrap;background:#B23A2B;color:#F7EFDD;text-decoration:none;' +
     'font:700 16px/1 "Noto Serif SC",serif;letter-spacing:2px;border-radius:3px;' +
     'box-shadow:0 3px 0 #7E2418,0 0 0 2px #F7EFDD inset;transition:transform .15s ease}' +
     '.lt-back:hover{color:#F7EFDD;transform:translateY(-2px)}' +
