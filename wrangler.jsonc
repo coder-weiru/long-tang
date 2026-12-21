@@ -1,0 +1,8 @@
+{
+  // The 弄堂棋牌室 home page, served as static files from ./public
+  "name": "long-tang",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

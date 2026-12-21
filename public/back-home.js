@@ -2,15 +2,18 @@
  * 回弄堂 — a "back to the home page" button for every game page.
  *
  * Add this one line just before </body> in a game page:
- *   <script src="../back-home.js" defer></script>
+ *   <script src="https://long-tang.light-bulb.workers.dev/back-home.js" defer></script>
  *
- * The button links to "../" (the home page one folder up).
+ * The button links to the site this script is loaded from (the home page).
  * To point it somewhere else, add data-home to the tag:
- *   <script src="../back-home.js" data-home="https://example.com/" defer></script>
+ *   <script src="…/back-home.js" data-home="https://example.com/" defer></script>
  */
 (function () {
   var script = document.currentScript;
-  var home = (script && script.getAttribute('data-home')) || '../';
+  var home = script && script.getAttribute('data-home');
+  if (!home) {
+    try { home = new URL('./', script.src).href; } catch (e) { home = '/'; }
+  }
 
   var style = document.createElement('style');
   style.textContent =
